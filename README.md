@@ -6,6 +6,7 @@ Every pixel is read from the scan on the released mesh, as the mean of three dep
 
 | folder | block | layers | papyrus | voxel |
 |---|---|---|---|---|
+| PHerc1482p | PHerc. 1482p | 78 | 850 cm2 | 8.141 um |
 | PHerc1756p | PHerc. 1756p | 52 | 331 cm2 | 8.139 um |
 | cass94snumero_lower | cass94snumero, lower part | 27 | 292 cm2 | 8.139 um |
 | cass94snumero_upper | cass94snumero, upper part | 54 | 1054 cm2 | 8.139 um |
