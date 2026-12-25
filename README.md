@@ -7,6 +7,7 @@ Every pixel is read from the scan on the released mesh, as the mean of three dep
 | folder | block | layers | papyrus | voxel |
 |---|---|---|---|---|
 | PHerc1756p | PHerc. 1756p | 52 | 331 cm2 | 8.139 um |
+| cass94snumero_lower | cass94snumero, lower part | 27 | 292 cm2 | 8.139 um |
 | cass94snumero_upper | cass94snumero, upper part | 54 | 1054 cm2 | 8.139 um |
 
 Inside a folder are the two finest levels of a deep zoom picture of the whole block, tiles of 512 pixels named `level/column_row.webp`. `fine.json` holds the size of the picture and says which tiles exist (one bit each, row by row). The coarser levels, the place of every layer in the picture (`turns.json`) and the ink lie with the page.
